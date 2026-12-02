@@ -1,0 +1,11 @@
+[package]
+name = "ffu-utils"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "ffu"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
